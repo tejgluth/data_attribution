@@ -1,3 +1,7 @@
+Data attribution project on MNIST and CIFAR-10. `runMNIST.py` and `runCIFAR.py` train a small CNN, compute TracIn and influence-function scores for a test image, check the top-ranked training examples by retraining without them, and visualize gradient geometry, loss surfaces, runtime, and peak memory. The scripts also compare exact inverse Hessian-vector products with the LiSSA approximation. Output figures are saved in `results/` and `resultsCIFAR/`.
+
+Work log:
+
 4/14:
 fixed model saving bug and researched what library to use to programatically find RAM usage, decided to use pyutils, also started learning eigenvalues/basic linear algebra
 
@@ -19,7 +23,8 @@ created RAM visualization completely, took a lot of outside of class hours thoug
 5/08-5/15: 
 applied the file to a more complicated image recognition cifar-10 dataset, changed values and the model type to make it work and interpreted results
 
-
+5/16-5/22:
+worked on a kaggle competition since I finished: ROGII - Wellbore Geology Prediction. Curently in the top 30% but working on improving it
 
 bibliography:
 https://www.jmlr.org/papers/volume18/16-491/16-491.pdf (LiSSA)
